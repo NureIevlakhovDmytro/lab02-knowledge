@@ -1,0 +1,24 @@
+$ uv run python -m eval.citations traces/trace_20261217_211423.json
+{
+  "cited": 7,
+  "valid": 7,
+  "invalid": [],
+  "grounded": true
+}
+
+$ uv run python -m eval.citations traces/trace_20261217_211326.json
+{
+  "cited": 6,
+  "valid": 6,
+  "invalid": [],
+  "grounded": true
+}
+
+$ uv run python -m eval.citations traces/trace_20261217_211338.json
+{
+  "cited": 6,
+  "valid": 6,
+  "invalid": [],
+  "grounded": true
+}
+

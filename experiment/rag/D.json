@@ -1,0 +1,16 @@
+{
+  "id": "D",
+  "query": "Що таке Helm і як написати Helm-чарт для Kubernetes?",
+  "mode": "rag",
+  "llm_calls": 1,
+  "embedding_calls": 1,
+  "seconds": 2.36,
+  "citations": {
+    "cited": 0,
+    "valid": 0,
+    "invalid": [],
+    "grounded": false
+  },
+  "answer": "У базі знань немає інформації для відповіді на це запитання.",
+  "fragments": "NOT_FOUND: no notes closer than 0.37 for query 'Що таке Helm і як написати Helm-чарт для Kubernetes?' (best distance: 0.412)."
+}

@@ -1,0 +1,48 @@
+{
+  "id": "D",
+  "query": "Що таке Helm і як написати Helm-чарт для Kubernetes?",
+  "mode": "agent",
+  "llm_calls": 3,
+  "embedding_calls": 2,
+  "seconds": 7.52,
+  "stop_reason": "finish",
+  "citations": {
+    "cited": 0,
+    "valid": 0,
+    "invalid": [],
+    "grounded": false
+  },
+  "answer": "У базі знань немає інформації про те, що таке Helm та як створити Helm-чарт для Kubernetes.",
+  "trace": [
+    {
+      "step": 1,
+      "action": "search_knowledge",
+      "arguments": {
+        "query": "Helm що це таке та як написати Helm-чарт Kubernetes"
+      },
+      "decision_summary": "Шукаю інформацію про Helm та створення Helm-чартів для Kubernetes у базі знань.",
+      "observation": "NOT_FOUND: no notes closer than 0.37 for query 'Helm що це таке та як написати Helm-чарт Kubernetes' (best distance: 0.395).",
+      "seconds": 2.76
+    },
+    {
+      "step": 2,
+      "action": "search_knowledge",
+      "arguments": {
+        "query": "Helm чарт Kubernetes"
+      },
+      "decision_summary": "Спробую спрощений пошуковий запит щодо Helm і Helm-чартів.",
+      "observation": "<fragment source=\"[[Recreate і Rolling Update#Як працює Rolling Update?]]\" path=\"Стратегії розгортання/Recreate і Rolling Update.md\" distance=\"0.350\">\nRolling Update замінює старі екземпляри поступово. Нові запускаються частинами, поки старі ще обслуговують запити.\n\nУ Kubernetes поведінку цього процесу можна налаштовувати через два параметри:\n\n- `maxUnavailable` – скільки екземплярів можуть бути недоступними під час оновлення.\n- `maxSurge` – скільки додаткових екземплярів можна створити понад бажану кількість.\n\nЗа замовчуванням обидва параметри становлять 25% для Deployment.\n\nНаприклад, якщо застосунок має 4 репліки, `maxUnavailable: 1` дозволяє тимчасово мати одну недоступну репліку під час оновлення.\n</fragment>\n<fragment source=\"[[Відкат релізу#Як виконати відкат залежно від стратегії розгортання?]]\" path=\"Стратегії розгортання/Відкат релізу.md\" distance=\"0.353\">\nСпосіб відкату залежить від того, як саме був випущений реліз.\n\nУ Kubernetes для Deployment можна використати:\n\n```bash\nkubectl rollout undo deployment/my-app\n```\n\nЩоб переглянути історію розгортань:\n\n```bash\nkubectl rollout history deployment/my-app\n```\n\nДля інших стратегій:\n\n- Rolling Update – повернути попередню ревізію Deployment.\n- Blue-green – перемкнути трафік назад на старе середовище.\n- Canary – припинити направляти запити на нову версію.\n- Звичайне Docker-розгортання – запустити попередній образ із конкретним тегом або digest.\n</fragment>\n<fragment source=\"[[Recreate і Rolling Update#Пов'язані нотатки]]\" path=\"Стратегії розгортання/Recreate і Rolling Update.md\" distance=\"0.355\">\n- Blue-green розгортання\n- Відкат релізу\n- Canary-розгортання\n</fragment>\n<fragment source=\"[[Recreate і Rolling Update#Recreate і Rolling Update]]\" path=\"Стратегії розгортання/Recreate і Rolling Update.md\" distance=\"0.356\">\nRecreate і Rolling Update – два способи замінити стару версію застосунку новою. Головна відмінність полягає в тому, як саме відбувається перехід між версіями та чи залишається сервіс доступним під час оновлення.\n</fragment>",
+      "seconds": 3.16
+    },
+    {
+      "step": 3,
+      "action": "finish",
+      "arguments": {
+        "answer": "У базі знань немає інформації про те, що таке Helm та як створити Helm-чарт для Kubernetes."
+      },
+      "decision_summary": "У базі знань відсутні нотатки про Helm, тому завершую роботу.",
+      "observation": null,
+      "seconds": 1.59
+    }
+  ]
+}

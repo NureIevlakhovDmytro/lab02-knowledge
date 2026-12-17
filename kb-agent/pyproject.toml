@@ -1,0 +1,23 @@
+[project]
+name = "kb-agent"
+version = "1.0.0"
+description = "AI-агент з базою знань Obsidian і Chroma (ЛР 2, варіант 5: CI/CD і контейнеризація)"
+readme = "README.md"
+authors = [
+    { name = "Dmytro Yevlakhov", email = "dmytro.ievlakhov@nure.ua" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "chromadb>=1.5.9",
+    "google-genai>=3.11.1",
+    "python-dotenv>=1.2.4",
+    "python-frontmatter>=1.3.0",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
