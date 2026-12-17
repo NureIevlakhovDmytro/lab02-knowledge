@@ -6,7 +6,7 @@
 - Дата: 17.12.2026
 - Автор: Євлахов Дмитро Юрійович, група ПЗПІз-23-1, e-mail dmytro.ievlakhov@nure.ua
 - Ліцензія нотаток: CC BY 4.0; ліцензія коду: MIT
-- Посилання на архіви: сховище <додається після завантаження>, репозиторій <додається після завантаження>
+- Посилання на архіви: сховище і репозиторій (ZIP) https://drive.google.com/drive/folders/16bCRlvoZ5RHpOZnVNvbY9FMZsSjnIP4d; репозиторій https://github.com/NureIevlakhovDmytro/lab02-knowledge
 
 ## 2. Призначення
 - Предметна область: CI/CD і контейнеризація
